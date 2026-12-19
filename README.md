@@ -2,7 +2,6 @@
 
 Full Stack Developer from Novi Sad, Serbia, with 7+ years of experience building web and mobile apps end to end: from Java, Go, Python and PHP backends to fast, polished React and Flutter interfaces. LLMs and AI agents are part of my everyday workflow.
 
-- 💼 Full Stack Developer at **Funteron**, working on a sports betting app with a Flutter frontend and Java and Go services
 - 🌐 Portfolio: [milenkoilic.dev](https://milenkoilic.dev/)
 - 📫 Open to new projects and collaborations
 
